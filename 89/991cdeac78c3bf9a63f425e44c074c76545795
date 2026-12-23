@@ -1,0 +1,19 @@
+README.org
+  s_bc18f67ebb7dd2::t_2a78abd8a6d9d5 12,291,329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "89991cdeac78c3bf9a63f425e44c074c76545795",
+  "prompts": {},
+  "sessions": {
+    "s_bc18f67ebb7dd2": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2a2d2-bb99-70c9-938f-1cb4d1e1b3c0",
+        "model": "deepseek-flash"
+      },
+      "human_author": "Gong Min <yssource@163.com>"
+    }
+  }
+}
