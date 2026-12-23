@@ -9,7 +9,7 @@
 #+LAYOUT: post
 #+TAGS: OFFICE(o) COMPUTER(c) HOME(h) PROJECT(p) READING(r)
 #+CATEGORIES:
-#+DESCRIPTON: A&B professional platform for quantitative finance. God is asking & bidding Me. ABQ. GABQ. GABM.
+#+DESCRIPTION: A&B professional platform for quantitative finance. God is asking & bidding Me. ABQ. GABQ. GABM.
 #+KEYWORDS: quant c++
 #+STARTUP: overview
 #+STARTUP: logdone
@@ -279,9 +279,6 @@ abquant 分为三大模块 a) 数据获取 b) 策略回测 c) 模拟/实盘交�
    [[file:./screenshot/pyabqstockday.png]]
 * DONE Development:
   CLOSED: [2021-01-01 Fri 00:00]
-  :LOGBOOK:
-  - State "DONE"       from "STARTED"    [2021-01-01 Fri 00:00]
-  :END:
   - 兼容 rqalpha apis ::
   1. [X] get_price
   2. [X] get_fundamentals[fn:1]
@@ -291,10 +288,7 @@ abquant 分为三大模块 a) 数据获取 b) 策略回测 c) 模拟/实盘交�
   - 东方财富 概念 apis ::
   1. [X] easymoney concept base get_blocks
   2. [X] easymoney concept history get_price
-* WAITING Development:
-  :LOGBOOK:
-  - State "STARTED"    from "DONE"       [2021-02-13 Sat 00:00]
-  :END:
+* Planned Development
   - 对 Docker, K8s 的支持 ::
 * 开发初衷
   作者本人专业是理论物理，工作经验则是程序开发，很偶然在网上了解到了量化交易，觉得可以利用上以前的知识和经验，于是乎喜欢上了量化交易。
@@ -332,4 +326,4 @@ All rights reserved.
 
 * Footnotes
 
-[fn:1]闭源
+[fn:1] 闭源
