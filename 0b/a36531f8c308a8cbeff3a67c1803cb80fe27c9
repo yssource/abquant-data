@@ -1,0 +1,19 @@
+abquant/utils/trading_days.py
+  s_bc18f67ebb7dd2::t_6750f384e2c2e2 605-622
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0ba36531f8c308a8cbeff3a67c1803cb80fe27c9",
+  "prompts": {},
+  "sessions": {
+    "s_bc18f67ebb7dd2": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2a2d2-bb99-70c9-938f-1cb4d1e1b3c0",
+        "model": "deepseek-flash"
+      },
+      "human_author": "Gong Min <yssource@163.com>"
+    }
+  }
+}
